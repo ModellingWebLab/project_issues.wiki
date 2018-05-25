@@ -1,4 +1,4 @@
-# Web Lab Workshop 2018
+### Introduction
 
 The ‘Cardiac Electrophysiology Web Lab’ project is running our first annual workshop on the 20th – 21st June 2018, in Oxford, UK. It is part of HARMONY2018, the annual hackathon for the COmputational Modelling in BIology NEtwork (COMBINE). Further details and registration can be found at https://www.co.mbine.org/events/HARMONY_2018 - you can sign up just for the two days of the Web Lab workshop itself, or come for the whole week. Several of the Web Lab team will be present throughout. There will also be a workshop dinner on the Wednesday evening.
  
