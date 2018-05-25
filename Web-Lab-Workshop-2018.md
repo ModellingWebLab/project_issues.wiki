@@ -12,3 +12,13 @@ The focus this year is on developers and eager early adopters, rather than typic
 - Other standards support and development, e.g. metadata annotation, ontologies
 - Linking the Web Lab to other tools and resources, e.g. the Physiome Model Repository, data archives
 - Result visualisation - what kinds of plots/graphics are needed? What tools can we build upon to provide these?
+
+### Agenda
+
+We are starting to flesh out a more detailed [agenda](https://docs.google.com/spreadsheets/d/1c0FPWu57HvqE3flBCZ6x9hsAy0RJRlRYweYejgdvbXE/edit#gid=231490620) for the workshop, although we hope to leave plenty of time for hacking (whether on code or documents) in smaller groups on topics of mutual interest. Wednesday morning will thus consist of:
+1.	Introduction to the Web Lab
+2.	Introductions by other participants
+3.	Discussion of workshop goals
+4.	Organising into smaller working groups
+
+For your introduction, please could you **prepare in advance up to 3 slides** covering: what you are working on (relevant to the workshop), your goal(s) for the workshop, and what you see as the key issues around building mathematical models of biology from experimental data. There will also be time for you to give a brief demo of any tools you are building, if you wish. Please could you send Jonathan your slides and what you propose to demo by Monday 18th June.
