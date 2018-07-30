@@ -32,7 +32,7 @@
     - Will have separate triple store that Django can talk to, possibly Virtuoso (PMR uses this)
         - Need to be careful with configuration
         - Could also look at Neo4J, or rdflib can use postgres as store
-    - Use datacite ontology to make citing things in Web Lab easier
+    - Use [datacite ontology(https://groups.google.com/a/datacite.org/forum/#!topic/dc2map/-RLKw75WjEM) to make citing things in Web Lab easier
     - Use identifiers.org; also FMA, OPB
 - Ontology design
     - Probably do need to make our own, in OBO or OWL format
