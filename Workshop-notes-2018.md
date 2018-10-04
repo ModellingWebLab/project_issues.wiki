@@ -1,20 +1,23 @@
 # Notes from the Web Lab workshop 2018
 
 - Rename 'result' and 'experiment' to 'prediction' in data model
-- Dataset gets used for Prediction, experimental data, inferred parameters
+- Dataset gets used for prediction, experimental data, inferred parameters
     - Though Prediction extends this with Model & Protocol (version) links
-    - Experimental data also has a Protocol (version) link
+    - ExperimentalData also has a Protocol (version) link
         - We might want to make this update-able? Only if fits haven't been run yet? Because you don't want to have to upload data again whenever you tweak the protocol to match it better, or have multiple copies of the raw data files when the metadata about a Dataset changes
         - Or should a Dataset be able to link to multiple Protocols, and then when you create a fit you choose which one?
         - Does it make sense to have versions of Datasets? Certainly things like Figshare consider a Dataset immutable, and any changes (even purely metadata ones) result in a new DOI.
-    - Inferred parameters link to the fitting spec, and hence to the model, experimental data, and protocol
+        - I feel like a new Protocol should be able to link to existing Datasets without having to create new versions thereof
+    - Inferred parameters link to the fitting spec, and hence (but also directly?) to the model, experimental data, and protocol
     - So probably need one common base Dataset class and three concrete subclasses
-- Need to store (and be able to specify) RNG seed
 - Fitting
     - A FittingSpec is NOT just a special protocol
     - Needs a reference to a Dataset (and via that a Protocol version, or directly a Protocol version) and a Model version
+        - Link to versions or entities? A FittingResult needs to link to versions...
     - Use actual pints code (more or less) as the spec, but create simple cases from GUI
-    - Need to think about the guided GUI, e.g. how to select relevant data/proto, which parameters to fit, how to fit params that might not be annotated normally
+        - May also need a simple file with the data as given in the GUI? So can clone via GUI (see below). Though how do you keep these in sync? Or delete simple file if Pints code changed? Or...
+    - Need to think about the guided GUI, e.g. how to select relevant data/proto, which parameters to fit, how to fit params that might not be annotated normally (see paper)
+    - Need to store (in fitting result) and optionally be able to specify (in fitting spec) RNG seed
     - The Dataset used should be able to set model (& protocol?) parameters directly if their values were measured
         - This might reduce the need to have many different variations on protocols, e.g. different pacing frequencies. The downside is that you couldn't then use these naturally to compare forward simulations of a model.
         - Need to match based on ontology term, with a checkbox provided to allow the user to decide whether to accept the Dataset's value?
